@@ -1,4 +1,4 @@
-# Beginner Node.js HTTP Server
+# Node.js HTTP Server
 
 This project is a small learning-friendly Node.js server that uses only built-in modules:
 
